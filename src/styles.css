@@ -1,0 +1,150 @@
+@import "tailwindcss" source(none);
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-gold: var(--gold);
+
+  --shadow-glow: 0 0 38px -8px rgba(29, 99, 255, 0.55);
+  --shadow-cyan: 0 0 32px -10px rgba(56, 189, 248, 0.45);
+  --shadow-card: 0 18px 48px -24px rgba(0, 0, 0, 0.85);
+}
+
+/* OLED-Black Metallic Tech Dark Mode — IPTV Samsung */
+:root {
+  --radius: 0.625rem;
+
+  --background: #050914;
+  --foreground: #f0f6ff;
+
+  --card: #0d1526;
+  --card-foreground: #f0f6ff;
+
+  --popover: #0b1222;
+  --popover-foreground: #f0f6ff;
+
+  /* Primary: Samsung Sapphire Blue */
+  --primary: #1d63ff;
+  --primary-foreground: #f8fbff;
+
+  --secondary: #121e36;
+  --secondary-foreground: #f0f6ff;
+
+  --muted: #101a2e;
+  --muted-foreground: #94a3b8;
+
+  /* Accent: Luminous Sky-Cyan */
+  --accent: #38bdf8;
+  --accent-foreground: #031122;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #f8fafc;
+
+  --border: rgba(56, 189, 248, 0.18);
+  --input: rgba(56, 189, 248, 0.22);
+  --ring: rgba(56, 189, 248, 0.55);
+
+  --whatsapp: #22c55e;
+  --whatsapp-foreground: #031409;
+  --gold: #38bdf8;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    scroll-behavior: smooth;
+    background-color: #050914;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+  ::selection {
+    background: rgba(29, 99, 255, 0.45);
+    color: #f0f6ff;
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  max-width: 82rem;
+}
+
+@utility metal-card {
+  background: linear-gradient(165deg, rgba(16, 27, 49, 0.92) 0%, rgba(10, 17, 32, 0.96) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  box-shadow: inset 0 1px 0 0 rgba(240, 246, 255, 0.06), 0 18px 40px -24px rgba(0, 0, 0, 0.85);
+}
+
+@utility metal-card-featured {
+  background: linear-gradient(165deg, rgba(29, 99, 255, 0.2) 0%, rgba(13, 21, 38, 0.98) 45%, rgba(7, 13, 27, 0.99) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.5);
+  box-shadow: inset 0 1px 0 0 rgba(56, 189, 248, 0.35), 0 0 42px -10px rgba(29, 99, 255, 0.5);
+}
+
+@utility tech-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility gradient-text {
+  background: linear-gradient(110deg, #f0f6ff 0%, #38bdf8 48%, #1d63ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility sapphire-glow-btn {
+  box-shadow: 0 0 28px -6px rgba(29, 99, 255, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}

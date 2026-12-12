@@ -1,0 +1,55 @@
+# IPTV Samsung — Contexto Técnico Completo
+
+> IPTV Samsung: 4K Nativo para Smart TV Samsung (Tizen OS, Crystal UHD, QLED, Neo QLED e OLED). Mais de 35.000 canais ao vivo, filmes, séries e futebol em 4K H265 sem TV Box, com ativação guiada e teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvsamsung.site/
+- **Marca / Serviço:** IPTV Samsung
+- **Título principal:** IPTV Samsung — 4K Nativo na sua Smart TV Tizen OS sem Travar
+- **País / Idioma:** Brasil (pt-BR)
+- **Avaliação de clientes:** 4,9/5 com mais de 11.300 Smart TVs Samsung ativadas
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, futebol, esportes, desenhos, adulto (+18) com senha e conteúdos dublados e legendados
+- **Qualidade e codecs:** 4K UHD, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos suportados:** M3U, Xtream Codes API, MAG, HLS, MPEGTS e RTMP
+- **Aplicativos Samsung Store compatíveis:** SmartOne IPTV, IBO Player, Bob Player, DuplexPlay, IPTV Smarters
+- **Internet recomendada:** 15 Mbps (HD / Full HD), 25–30+ Mbps (4K H265 via cabo Ethernet ou Wi-Fi 5 GHz)
+- **Checkout oficial:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvsamsung
+- **Atendimento WhatsApp:** +55 62 98265-8713
+
+## Planos e Preços (BRL)
+- **IPTV Samsung Mensal:** R$35 (1 mês de acesso completo)
+- **IPTV Samsung Trimestral:** R$90 (3 meses de acesso completo)
+- **IPTV Samsung Semestral:** R$170 (6 meses de acesso completo)
+- **IPTV Samsung Anual:** R$280 (12 meses de acesso completo — economia de R$140)
+
+## Compatibilidade de Hardware Samsung
+- **Linhas modernas (2018–2026):** Crystal UHD (AU, BU, CU, DU), QLED 4K, Neo QLED Mini LED, OLED S90/S95, The Frame e séries NU, RU, TU com Tizen OS nativo.
+- **Linhas anteriores:** Séries J, K, M/MU e N/NU com players leves compatíveis ou orientação HDMI (Fire TV Stick / Google TV) quando necessário.
+- **Dispositivos adicionais:** Smartphones Android, iPhone/iPad (iOS), computadores Windows/Mac, TV Box Android, Amazon Fire TV Stick e receptores MAG.
+
+## Páginas Principais
+- [Página Inicial](https://iptvsamsung.site/)
+- [Planos](https://iptvsamsung.site/planos)
+- [Benefícios](https://iptvsamsung.site/beneficios)
+- [Como Funciona](https://iptvsamsung.site/como-funciona)
+- [Teste Grátis](https://iptvsamsung.site/teste)
+- [FAQ](https://iptvsamsung.site/faq)
+- [Blog](https://iptvsamsung.site/blog)
+- [Contato](https://iptvsamsung.site/contato)
+- [Política de Privacidade](https://iptvsamsung.site/politica-de-privacidade)
+- [Termos de Uso](https://iptvsamsung.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Completas)
+- **Preciso comprar TV Box ou aparelho externo para usar IPTV na Smart TV Samsung?** Não. Nossa lista IPTV Samsung foi otimizada para rodar diretamente nos players oficiais da loja Samsung Apps no sistema Tizen OS (modelos Crystal UHD, QLED, Neo QLED, OLED e séries 2018 a 2026). Você instala o aplicativo pelo controle remoto e assiste sem cabos extras.
+- **Quais aplicativos funcionam melhor na loja Samsung Apps (Tizen OS)?** SmartOne IPTV, Bob Player, IBO Player, DuplexPlay, IPTV Smarters e players com suporte a Xtream Codes e URL M3U. No teste grátis, nossa equipe indica o melhor app para o ano e modelo exato da sua TV.
+- **O IPTV Samsung roda em 4K e HDR sem travamentos nas TVs QLED e Crystal UHD?** Sim. Utilizamos codificação H265 (HEVC) combinada com servidores CDN distribuídos no Brasil, entregando imagem 4K UHD real com baixa latência a partir de 25 Mbps.
+- **Como funciona o teste grátis na minha Smart TV Samsung?** Basta chamar no WhatsApp +55 62 98265-8713 informando o modelo da sua TV Samsung. Enviamos as credenciais completas com mais de 35.000 canais e suporte guiado por foto.
+- **Se eu tiver uma Smart TV Samsung mais antiga, ainda consigo usar?** Sim. Atendemos desde as linhas J, K, M e N até os painéis Neo QLED e OLED mais recentes.
+- **Como faço para pagar e renovar com segurança?** Pix instantâneo, cartão de crédito ou boleto pelo checkout oficial, sem fidelidade nem renovação automática indesejada.
+
+## Guias e Artigos do Blog (2026)
+- [Como instalar IPTV na Smart TV Samsung (Tizen OS) passo a passo](https://iptvsamsung.site/blog/como-instalar-iptv-smart-tv-samsung-tizen)
+- [Os melhores aplicativos de IPTV disponíveis na loja Samsung Apps em 2026](https://iptvsamsung.site/blog/melhores-aplicativos-iptv-loja-samsung-2026)
+- [Como configurar imagem 4K e HDR para IPTV em TVs Samsung QLED e Crystal UHD](https://iptvsamsung.site/blog/configurar-4k-hdr-iptv-samsung-qled-crystal)
+- [IPTV travando na TV Samsung? 6 ajustes de Wi-Fi, cabo e cache que resolvem](https://iptvsamsung.site/blog/iptv-samsung-travando-como-resolver-dns-wifi)
+- [Como colocar IPTV em Smart TV Samsung mais antiga (séries J, K, M e N)](https://iptvsamsung.site/blog/smart-tv-samsung-antiga-como-usar-iptv)

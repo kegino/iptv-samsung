@@ -1,0 +1,49 @@
+# IPTV Samsung
+
+> IPTV Samsung: 4K Nativo para Smart TV Samsung (Tizen OS, Crystal UHD, QLED, Neo QLED e OLED). Mais de 35.000 canais ao vivo, filmes, séries e futebol em 4K H265 sem TV Box, com instalação guiada e teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptvsamsung.site/
+- **Marca / Serviço:** IPTV Samsung
+- **Título principal:** IPTV Samsung — 4K Nativo na sua Smart TV Tizen OS sem Travar
+- **País / Idioma:** Brasil (pt-BR)
+- **Avaliação:** 4,9/5 (mais de 11.300 Smart TVs Samsung ativadas)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, futebol, esportes, desenhos, adulto (+18) opcional e legendados
+- **Qualidade e codecs:** 4K UHD, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos Samsung Store compatíveis:** SmartOne IPTV, IBO Player, Bob Player, DuplexPlay, IPTV Smarters (M3U / Xtream Codes / HLS / MPEGTS / RTMP / MAG)
+- **Internet recomendada:** 15 Mbps (HD / Full HD), 25–30+ Mbps (4K H265)
+- **Atendimento WhatsApp:** +55 62 98265-8713 (https://api.whatsapp.com/send?phone=5562982658713)
+
+## Planos e Preços (BRL)
+- **IPTV Samsung Mensal (1 mês):** R$35
+- **IPTV Samsung Trimestral (3 meses):** R$90
+- **IPTV Samsung Semestral (6 meses):** R$170
+- **IPTV Samsung Anual (12 meses):** R$280 (melhor custo-benefício)
+
+## Páginas Principais
+- [Página Inicial](https://iptvsamsung.site/)
+- [Planos IPTV Samsung](https://iptvsamsung.site/planos)
+- [Benefícios Tizen 4K](https://iptvsamsung.site/beneficios)
+- [Como Funciona](https://iptvsamsung.site/como-funciona)
+- [Teste Grátis](https://iptvsamsung.site/teste)
+- [Perguntas Frequentes (FAQ)](https://iptvsamsung.site/faq)
+- [Blog Técnico](https://iptvsamsung.site/blog)
+- [Contato](https://iptvsamsung.site/contato)
+- [Política de Privacidade](https://iptvsamsung.site/politica-de-privacidade)
+- [Termos de Uso](https://iptvsamsung.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Preciso comprar TV Box para usar IPTV na Smart TV Samsung?** Não. Nossa lista roda nativamente nos players oficiais da loja Samsung Apps no Tizen OS (Crystal UHD, QLED, Neo QLED, OLED e séries 2018 a 2026).
+- **Quais aplicativos funcionam melhor na loja Samsung Apps?** SmartOne IPTV, IBO Player, Bob Player, DuplexPlay e IPTV Smarters com suporte a M3U e Xtream Codes.
+- **Roda em 4K e HDR sem travamentos?** Sim, com codificação H265 (HEVC) e CDN no Brasil a partir de 25 Mbps estáveis.
+- **Posso testar antes de assinar?** Sim, o teste grátis libera o catálogo completo com instalação guiada por foto via WhatsApp.
+
+## Guias e Artigos do Blog
+- [Como instalar IPTV na Smart TV Samsung (Tizen OS) passo a passo](https://iptvsamsung.site/blog/como-instalar-iptv-smart-tv-samsung-tizen)
+- [Os melhores aplicativos de IPTV disponíveis na loja Samsung Apps em 2026](https://iptvsamsung.site/blog/melhores-aplicativos-iptv-loja-samsung-2026)
+- [Como configurar imagem 4K e HDR para IPTV em TVs Samsung QLED e Crystal UHD](https://iptvsamsung.site/blog/configurar-4k-hdr-iptv-samsung-qled-crystal)
+- [IPTV travando na TV Samsung? 6 ajustes de Wi-Fi, cabo e cache que resolvem](https://iptvsamsung.site/blog/iptv-samsung-travando-como-resolver-dns-wifi)
+- [Como colocar IPTV em Smart TV Samsung mais antiga (séries J, K, M e N)](https://iptvsamsung.site/blog/smart-tv-samsung-antiga-como-usar-iptv)
+
+## Contexto Completo
+- [Versão estendida](https://iptvsamsung.site/llms-full.txt)
