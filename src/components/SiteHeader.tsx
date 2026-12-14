@@ -49,7 +49,7 @@ export function SiteHeader() {
             width={34}
             height={34}
             decoding="async"
-            className="size-8.5 rounded-lg ring-1 ring-sky-400/35 shadow-[0_0_16px_-2px_rgba(29,99,255,0.65)]"
+            className="size-8.5 rounded-lg ring-sky-400/35 shadow-[0_0_16px_-2px_rgba(29,99,255,0.65)] transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="flex items-center gap-1.5">
             <span className="tracking-tight text-foreground">IPTV</span>
