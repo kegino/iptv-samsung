@@ -29,7 +29,7 @@ export function SiteFooter() {
             IPTV Samsung entrega 4K nativo na sua Smart TV Tizen OS — Crystal UHD, QLED, Neo QLED e OLED — com 35.000+ canais, filmes, séries, esportes sem travar e instalação guiada pelo WhatsApp.
           </p>
 
-          <p className="mt-3 text-xs font-medium uppercase tracking-[0.14em] text-slate-500">
+          <p className="mt-3 text-xs font-medium uppercase tracking-[0.14em] text-slate-400">
             Tizen OS • H265 4K • M3U • Xtream • HLS • Suporte {WHATSAPP_DISPLAY}
           </p>
 
@@ -71,7 +71,7 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-sky-400/10">
-        <div className="container-page flex flex-col items-center justify-between gap-2 py-6 text-xs text-slate-500 sm:flex-row">
+        <div className="container-page flex flex-col items-center justify-between gap-2 py-6 text-xs text-slate-400 sm:flex-row">
           <span>© {year} IPTV Samsung. Todos os direitos reservados.</span>
           <span>Compatível com Smart TVs Samsung 2018–2026 • Atendimento diário no Brasil</span>
         </div>

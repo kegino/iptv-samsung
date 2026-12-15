@@ -40,7 +40,6 @@ export function SiteHeader() {
         <Link
           to="/"
           className="flex items-center gap-2.5 font-display text-lg font-bold tracking-tight text-foreground"
-          aria-label="IPTV Samsung — Página inicial"
         >
           <img
             src="/logo.webp"
