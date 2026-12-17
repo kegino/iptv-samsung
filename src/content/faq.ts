@@ -34,7 +34,7 @@ export const FULL_FAQ: FaqItem[] = [
   ...HOME_FAQ,
   {
     q: "O que está incluído em todos os planos do IPTV Samsung?",
-    a: "Todos os planos — Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) — liberam o mesmo catálogo completo: 35.000+ canais ao vivo em 4K/Full HD/HD/SD, biblioteca de filmes e séries dublados e legendados, futebol, esportes, desenhos, adulto (+18) opcional com senha e protocolos M3U, MAG, HLS, MPEGTS e RTMP.",
+    a: "Todos os planos — Mensal (R$35), Trimestral (R$100), Semestral (R$170) e Anual (R$300) — liberam o mesmo catálogo completo: 35.000+ canais ao vivo em 4K/Full HD/HD/SD, biblioteca de filmes e séries dublados e legendados, futebol, esportes, desenhos, adulto (+18) opcional com senha e protocolos M3U, MAG, HLS, MPEGTS e RTMP.",
   },
   {
     q: "Posso usar a mesma assinatura no celular quando estiver fora de casa?",

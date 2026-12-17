@@ -12,8 +12,8 @@ import {
   ArrowRight,
   CheckCircle2,
   Sparkles,
-  Clock,
-} from "lucide-react";
+  Clock
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -34,38 +34,38 @@ const TIZEN_SPECS = [
     icon: Cpu,
     code: "OS-01",
     title: "Tizen OS Nativo",
-    desc: "Estrutura calibrada para processadores Crystal 4K e Neural Quantum, com zapping instantâneo direto pelo controle remoto.",
-  },
+    desc: "Estrutura calibrada para processadores Crystal 4K e Neural Quantum, com zapping instantâneo direto pelo controle remoto."
+        },
   {
     icon: Monitor,
     code: "VID-02",
     title: "HDR / 4K H265 (HEVC)",
-    desc: "Decodificação por hardware H265 com nitidez UHD real e até 40% menos consumo de banda mesmo em horários de pico.",
-  },
+    desc: "Decodificação por hardware H265 com nitidez UHD real e até 40% menos consumo de banda mesmo em horários de pico."
+        },
   {
     icon: CalendarClock,
     code: "EPG-03",
     title: "EPG Integrado",
-    desc: "Guia eletrônico de programação atualizado no fuso de Brasília, exibindo o programa atual, sinopse e o próximo horário.",
-  },
+    desc: "Guia eletrônico de programação atualizado no fuso de Brasília, exibindo o programa atual, sinopse e o próximo horário."
+        },
   {
     icon: AppWindow,
     code: "APP-04",
     title: "Apps da Samsung Store",
-    desc: "Compatível com SmartOne IPTV, IBO Player, Bob Player, DuplexPlay e Smarters — baixados direto da loja oficial Samsung Apps.",
-  },
+    desc: "Compatível com SmartOne IPTV, IBO Player, Bob Player, DuplexPlay e Smarters — baixados direto da loja oficial Samsung Apps."
+        },
   {
     icon: Volume2,
     code: "AUD-05",
     title: "Áudio Dolby & Stereo",
-    desc: "Faixas dubladas em português, áudio original com legendas e alta fidelidade para soundbars Samsung Q-Series.",
-  },
+    desc: "Faixas dubladas em português, áudio original com legendas e alta fidelidade para soundbars Samsung Q-Series."
+        },
   {
     icon: Camera,
     code: "SUP-06",
     title: "Suporte Guiado por Foto",
-    desc: "Envie uma foto da tela da sua TV no WhatsApp e nossa equipe vincula a lista remotamente com você passo a passo.",
-  },
+    desc: "Envie uma foto da tela da sua TV no WhatsApp e nossa equipe vincula a lista remotamente com você passo a passo."
+        },
 ];
 
 const SUPPORTED_LINES = [
@@ -80,20 +80,20 @@ const STORE_STEPS = [
     step: "PASSO 01",
     icon: Download,
     title: "Baixe o player na loja Samsung Apps",
-    desc: "Aperte o botão Home no controle remoto, abra a loja oficial da Samsung e instale o reprodutor recomendado para o modelo da sua TV.",
-  },
+    desc: "Aperte o botão Home no controle remoto, abra a loja oficial da Samsung e instale o reprodutor recomendado para o modelo da sua TV."
+        },
   {
     step: "PASSO 02",
     icon: KeyRound,
     title: "Receba seu acesso M3U/Xtream no WhatsApp",
-    desc: "Nossa equipe envia suas credenciais ou vincula a lista remotamente pelo código MAC do app em menos de 3 minutos.",
-  },
+    desc: "Nossa equipe envia suas credenciais ou vincula a lista remotamente pelo código MAC do app em menos de 3 minutos."
+        },
   {
     step: "PASSO 03",
     icon: Tv,
     title: "Curta 35.000+ canais em 4K na tela da sua TV",
-    desc: "Recarregue o aplicativo e aproveite futebol ao vivo, filmes em lançamento, séries e canais 4K sem travamentos.",
-  },
+    desc: "Recarregue o aplicativo e aproveite futebol ao vivo, filmes em lançamento, séries e canais 4K sem travamentos."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -102,8 +102,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -119,17 +119,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV Samsung" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "11320",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -139,11 +133,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -152,10 +146,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -166,14 +160,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (
@@ -336,8 +330,8 @@ function Index() {
               className="pointer-events-none absolute inset-0"
               style={{
                 background:
-                  "radial-gradient(circle at 50% 0%, rgba(29, 99, 255, 0.35) 0%, rgba(56, 189, 248, 0.12) 38%, transparent 72%)",
-              }}
+                  "radial-gradient(circle at 50% 0%, rgba(29, 99, 255, 0.35) 0%, rgba(56, 189, 248, 0.12) 38%, transparent 72%)"
+        }}
               aria-hidden="true"
             />
             <div className="relative mx-auto max-w-2xl">

@@ -39,7 +39,7 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     perMonth: "R$30,00 / mês",
     period: "3 meses de acesso completo",
     keyword: "Plano Trimestral IPTV Samsung",
@@ -55,8 +55,8 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
-    perMonth: "R$23,33 / mês • Economia de R$140",
+    price: "R$300",
+    perMonth: "R$25,00 / mês • Economia de R$120",
     period: "12 meses de acesso completo",
     keyword: "Plano Anual IPTV Samsung",
     featured: true,

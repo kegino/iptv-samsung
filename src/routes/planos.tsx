@@ -9,7 +9,7 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Planos IPTV Samsung — Assinatura 4K a partir de R$35/mês";
 const DESCRIPTION =
-  "Confira os planos IPTV Samsung para Smart TV Tizen OS: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. 35.000+ canais, 4K H265, filmes, séries e futebol.";
+  "Confira os planos IPTV Samsung para Smart TV Tizen OS: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. 35.000+ canais, 4K H265, filmes, séries e futebol.";
 
 const GUARANTEES = [
   {
