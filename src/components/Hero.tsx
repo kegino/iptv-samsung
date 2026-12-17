@@ -93,7 +93,7 @@ export function Hero() {
           />
         </div>
 
-        {/* 4.9/5 Verified Rating Bar */}
+        {/* 4,9/5 Verified Rating Bar */}
         <div className="mt-9 inline-flex flex-col items-center gap-2 rounded-xl border border-sky-400/20 bg-[#0D1526]/80 px-5 py-3 backdrop-blur-md sm:flex-row sm:gap-4">
           <div className="flex items-center gap-1" aria-label="Avaliação verificada 4,9 de 5 estrelas">
             {Array.from({ length: 5 }).map((_, i) => (
@@ -103,7 +103,7 @@ export function Hero() {
           </div>
           <span className="hidden h-4 w-px bg-sky-400/25 sm:block" aria-hidden="true" />
           <p className="text-xs text-slate-300 sm:text-sm">
-            Mais de <strong className="text-foreground">11.300 Smart TVs Samsung</strong> ativadas no Brasil
+            <strong className="text-foreground">10.480 Smart TVs Samsung</strong> ativadas no Brasil
           </p>
         </div>
 

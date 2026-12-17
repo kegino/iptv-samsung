@@ -7,7 +7,7 @@
 - **Marca / Serviço:** IPTV Samsung
 - **Título principal:** IPTV Samsung — 4K Nativo na sua Smart TV Tizen OS sem Travar
 - **País / Idioma:** Brasil (pt-BR)
-- **Avaliação:** 4,9/5 (mais de 11.300 Smart TVs Samsung ativadas)
+- **Avaliação:** 4,9/5 (10.480 Smart TVs Samsung ativadas)
 - **Catálogo:** 35.000+ canais ao vivo, filmes, séries, futebol, esportes, desenhos, adulto (+18) opcional e legendados
 - **Qualidade e codecs:** 4K UHD, Full HD, HD, SD e H265 (HEVC)
 - **Aplicativos Samsung Store compatíveis:** SmartOne IPTV, IBO Player, Bob Player, DuplexPlay, IPTV Smarters (M3U / Xtream Codes / HLS / MPEGTS / RTMP / MAG)
@@ -16,9 +16,9 @@
 
 ## Planos e Preços (BRL)
 - **IPTV Samsung Mensal (1 mês):** R$35
-- **IPTV Samsung Trimestral (3 meses):** R$90
+- **IPTV Samsung Trimestral (3 meses):** R$100
 - **IPTV Samsung Semestral (6 meses):** R$170
-- **IPTV Samsung Anual (12 meses):** R$280 (melhor custo-benefício)
+- **IPTV Samsung Anual (12 meses):** R$300 (melhor custo-benefício)
 
 ## Páginas Principais
 - [Página Inicial](https://iptvsamsung.site/)

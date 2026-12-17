@@ -119,6 +119,13 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV Samsung" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: "4.9",
+            reviewCount: "10480",
+            bestRating: "5",
+            worstRating: "1",
+          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
